@@ -1,0 +1,12 @@
+{
+  "name": "tiktok-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Feed TikTok actualizado mediante TikTok Display API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
